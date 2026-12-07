@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%);
+  color:  #f8fafc;
+  padding: 20px;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 420px;
+  background:rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 36px 32px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+.form-header{
+  text-align: center;
+  margin-bottom: 30px;
+}
+.form-header h2{
+  font-size: larger;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+.input-group{
+  margin-bottom: 20px;
+}
+.input-group label{
+  font-size: medium;
+  font-weight: 500;
+  margin-top: 5px;
+  color: rgb(185, 187, 255);
+}
+.input-wrapper{
+  align-items: center;
+  display: flex;
+}
+.input-group input{
+  width: 110%;
+  padding: 10px;
+  border: 2px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  background: rgba(26, 22, 22, 0.05) ;
+  font-size: 14px;
+  outline: none;
+color: #f8fafc;
+}
+#Submit{
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 10px;
+  font-size: 13px;
+  transition: all 0.25s ease;
+  cursor: pointer;
+  background:#6366f1 ;
+  color: white;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+#Submit:hover{
+  background: #4f46e5;
+}
+.error-message{
+  display: block;
+  color: #fc3355;
+  font-size: 12px;
+}
+.strength-meter{
+  height: 4px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  margin-top: 10px;
+  overflow: hidden;
+}
+.strength-bar{
+  height: 100%;
+  width: 0%;
+  background: #f43f5e;
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+.Redirect{
+  margin-top: 15px;
+  border-radius: 8px;
+  font-size: 15px;
+  text-align: center;
+  display: none;
+  color: #6ee7b7;
+}
